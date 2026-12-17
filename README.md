@@ -1,11 +1,3 @@
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=%F0%9F%9A%80+Embedded+Developer;%F0%9F%8C%90+IoT+%7C+LoRaWAN+%7C+Wi-SUN+%7C+Bluetooth;%E2%98%81%EF%B8%8F+AWS+%7C+MQTT+%7C+Cloud+Integration;%F0%9F%9B%B0%EF%B8%8F+ISRO+%7C+BHEL+%7C+Triveni+Turbines)](https://git.io/typing-svg)
-
-</div>
-
----
-
 ## 🛠️ Tech Stack
 
 **Languages**
